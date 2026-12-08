@@ -1,6 +1,6 @@
 Name:		apache-commons-daemon
 Version:	1.6.1
-Release:	1
+Release:	2
 Summary:	Java support classes for running applications as daemons
 Group:		Development/Java
 License:	ASL 2.0
